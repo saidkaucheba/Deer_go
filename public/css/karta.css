@@ -1,0 +1,142 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+    background-color: #A7B3BF;
+    font-family: 'Schiffbauer', Arial, sans-serif;
+}
+
+.header {
+    background-color: #0B1C2F;
+    height: 90px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 200px;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.header-left { display: flex; align-items: center; gap: 30px; }
+.logo-img { width: 70px; height: 70px; border-radius: 50%; overflow: hidden; }
+.logo-img img { width: 100%; height: 100%; }
+.brand { color: white; font-size: 40px; font-weight: bold; }
+
+.tab-switch {
+    display: flex;
+    background-color: #1a2f45;
+    border-radius: 12px;
+    padding: 5px;
+    gap: 5px;
+}
+
+.tab-option {
+    padding: 10px 25px;
+    border-radius: 8px;
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: 500;
+    background-color: transparent;
+}
+
+.tab-option:hover { background-color: #2a4055; }
+.nav-menu { display: flex; gap: 30px; align-items: center; }
+
+.profile-btn {
+    background-color: #D4D885;
+    color: black;
+    text-decoration: none;
+    padding: 10px 20px;
+    border-radius: 10px;
+    font-size: 18px;
+    font-weight: 500;
+}
+
+.profile-btn:hover { background-color: #b8c060; }
+
+.main {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 40px 40px;
+}
+
+.page-title {
+    font-size: 30px;
+    font-weight: bold;
+    color: #0B1C2F;
+    margin-bottom: 8px;
+}
+
+.page-sub {
+    font-size: 18px;
+    color: #333;
+    margin-bottom: 32px;
+}
+
+.map-layout {
+    display: flex;
+    gap: 30px;
+    align-items: flex-start;
+}
+
+.map-box {
+    flex: 2;
+    height: 550px;
+    border-radius: 16px;
+    overflow: hidden;
+    background: #ddd;
+}
+
+.map-info {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.info-card {
+    background: white;
+    border-radius: 16px;
+    padding: 24px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.info-icon { font-size: 36px; }
+
+.info-card h2 {
+    font-size: 20px;
+    font-weight: bold;
+    color: #0B1C2F;
+}
+
+.info-card p {
+    font-size: 16px;
+    color: #444;
+    line-height: 1.5;
+}
+
+.btn-row { display: flex; gap: 16px; }
+
+.btn {
+    font-family: 'Schiffbauer', Arial, sans-serif;
+    flex: 1;
+    height: 56px;
+    border-radius: 14px;
+    border: none;
+    font-size: 20px;
+    font-weight: 500;
+    cursor: pointer;
+    background: white;
+    color: black;
+}
+
+.btn:hover { background: #ddd; }
+
+@media (max-width: 900px) {
+    .map-layout { flex-direction: column; }
+    .map-box { height: 350px; }
+    .header { padding: 0 20px; }
+}
